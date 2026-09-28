@@ -137,8 +137,9 @@
     .dpp-card--featured .dpp-role { color: var(--color-accent); font-size: 11px; letter-spacing: 1.2px; }
 
     /* Dewan Penasehat — nama saja, no bingkai */
-    .dpp-penasehat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 760px; margin: 0 auto; }
-    @media (max-width: 700px) { .dpp-penasehat-grid { grid-template-columns: 1fr; max-width: 400px; } }
+    .dpp-penasehat-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; max-width: 900px; margin: 0 auto; }
+    .dpp-card--penasehat { flex: 0 0 240px; max-width: 240px; }
+    @media (max-width: 700px) { .dpp-card--penasehat { flex: 0 0 100%; max-width: 400px; } }
     .dpp-card--penasehat {
       border: 1.5px solid rgba(201,162,75,0.2);
       padding: 22px 14px;
