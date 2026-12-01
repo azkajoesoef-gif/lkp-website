@@ -1,0 +1,902 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <meta name="robots" content="noindex, nofollow">
+
+  <title>Verifikasi KTA | Lingkar Peduli Anak Negeri</title>
+
+  <meta name="description"
+        content="Halaman verifikasi Kartu Tanda Anggota Lingkar Peduli Anak Negeri.">
+
+  <link rel="icon"
+        href="assets/img/logo-lkp.png">
+
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #0b2545;
+      --navy-dark: #071a31;
+      --navy-light: #163c66;
+      --gold: #c9a24b;
+      --gold-light: #e8cf91;
+      --white: #ffffff;
+      --text: #182638;
+      --muted: #69788b;
+      --border: #e6eaf0;
+      --background: #f4f6fa;
+      --green: #168153;
+      --red: #ba3441;
+      --orange: #b77a17;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Inter", sans-serif;
+      color: var(--text);
+      background: var(--background);
+    }
+
+    .topline {
+      height: 5px;
+      background: linear-gradient(
+        90deg,
+        #a77b25,
+        #f0d48d,
+        #a77b25
+      );
+    }
+
+    .site-header {
+      padding: 18px 24px;
+      background: var(--navy);
+      color: white;
+    }
+
+    .header-inner {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .header-logo {
+      width: 54px;
+      height: 54px;
+      object-fit: contain;
+    }
+
+    .header-name {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: .3px;
+    }
+
+    .header-desc {
+      margin-top: 4px;
+      color: #b9c9dc;
+      font-size: 11px;
+      letter-spacing: 1.2px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 55px 20px 100px;
+      text-align: center;
+      background:
+        radial-gradient(
+          circle at 80% 10%,
+          rgba(201,162,75,.14),
+          transparent 40%
+        ),
+        linear-gradient(
+          140deg,
+          var(--navy),
+          var(--navy-dark)
+        );
+      color: white;
+    }
+
+    .hero-label {
+      color: var(--gold-light);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: clamp(26px, 5vw, 38px);
+      margin: 14px 0 12px;
+    }
+
+    .hero p {
+      color: #c6d2df;
+      font-size: 14px;
+      line-height: 1.7;
+      max-width: 520px;
+      margin: auto;
+    }
+
+    .container {
+      position: relative;
+      max-width: 660px;
+      margin: -65px auto 50px;
+      padding: 0 18px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 15px 55px rgba(8,29,56,.12);
+      border: 1px solid var(--border);
+    }
+
+    .card-top {
+      height: 5px;
+      background: linear-gradient(
+        90deg,
+        #9d762f,
+        #eacb83,
+        #9d762f
+      );
+    }
+
+    .card-body {
+      padding: 32px;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .status-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 66px;
+      height: 66px;
+      border-radius: 50%;
+      background: #edf8f2;
+      color: var(--green);
+      font-size: 30px;
+      margin: 0 auto 18px;
+    }
+
+    .title {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 0 0 10px;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .member-profile {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .photo-frame {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 132px;
+      height: 158px;
+      background: #e9edf3;
+      border: 4px solid white;
+      outline: 2px solid var(--gold);
+      border-radius: 13px;
+      overflow: hidden;
+      margin: 15px auto 18px;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .photo-placeholder {
+      font-size: 54px;
+      color: #8797a9;
+    }
+
+    .member-name {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: clamp(20px, 4vw, 27px);
+      font-weight: 800;
+      color: var(--navy);
+      margin: 2px 0 6px;
+      overflow-wrap: anywhere;
+    }
+
+    .member-role {
+      color: #5c6d81;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 30px;
+      padding: 9px 19px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .7px;
+      background: #e5f5eb;
+      color: var(--green);
+    }
+
+    .badge.invalid {
+      background: #fce9ea;
+      color: var(--red);
+    }
+
+    .badge.pending {
+      background: #fff4dd;
+      color: var(--orange);
+    }
+
+    .detail {
+      margin-top: 28px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .detail-row {
+      display: grid;
+      grid-template-columns: 40% 60%;
+      gap: 8px;
+      padding: 15px 18px;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    .detail-row:last-child {
+      border-bottom: none;
+    }
+
+    .detail-row:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    .detail-label {
+      color: var(--muted);
+    }
+
+    .detail-value {
+      font-weight: 700;
+      color: var(--navy);
+      overflow-wrap: anywhere;
+    }
+
+    .verification-note {
+      background: #f4f7fb;
+      border-left: 3px solid var(--gold);
+      border-radius: 6px;
+      padding: 14px 16px;
+      font-size: 12px;
+      line-height: 1.7;
+      color: #54677b;
+      margin-top: 25px;
+    }
+
+    .verification-time {
+      margin-top: 18px;
+      font-size: 11px;
+      color: #7b8999;
+      text-align: center;
+    }
+
+    .button {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--navy);
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 13px 20px;
+      border-radius: 9px;
+      margin-top: 20px;
+    }
+
+    .button:hover {
+      background: var(--navy-light);
+    }
+
+    .loading-spinner {
+      width: 36px;
+      height: 36px;
+      margin: 8px auto 24px;
+      border: 4px solid #e7ecf2;
+      border-top-color: var(--gold);
+      border-radius: 50%;
+      animation: spin .8s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    footer {
+      text-align: center;
+      padding: 0 20px 35px;
+      color: #718093;
+      font-size: 11px;
+      line-height: 1.9;
+    }
+
+    footer strong {
+      color: var(--navy);
+    }
+
+    @media (max-width: 500px) {
+      .header-logo {
+        width: 45px;
+        height: 45px;
+      }
+
+      .header-name {
+        font-size: 12px;
+      }
+
+      .hero {
+        padding: 45px 20px 95px;
+      }
+
+      .card-body {
+        padding: 26px 18px;
+      }
+
+      .detail-row {
+        padding: 13px 12px;
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="topline"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <img
+        class="header-logo"
+        src="assets/img/logo-lkp.png"
+        alt="Logo LKP"
+      >
+
+      <div>
+        <div class="header-name">
+          LINGKAR PEDULI ANAK NEGERI
+        </div>
+
+        <div class="header-desc">
+          SISTEM VERIFIKASI KEANGGOTAAN
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-label">
+      Identitas Resmi Organisasi
+    </div>
+
+    <h1>Verifikasi KTA LKP</h1>
+
+    <p>
+      Periksa keabsahan Kartu Tanda Anggota
+      Lingkar Peduli Anak Negeri melalui
+      sistem informasi keanggotaan resmi.
+    </p>
+  </section>
+
+  <main class="container">
+
+    <section class="card">
+      <div class="card-top"></div>
+
+      <div class="card-body">
+
+        <!-- LOADING -->
+        <div id="loading" class="center">
+          <div class="loading-spinner"></div>
+
+          <h2 class="title">
+            Memverifikasi KTA
+          </h2>
+
+          <p class="subtitle">
+            Sedang menghubungi database
+            keanggotaan LKP.
+          </p>
+        </div>
+
+        <!-- ERROR -->
+        <div id="errorBox" class="center hidden">
+          <div
+            class="status-icon"
+            style="background:#fce9ea;color:#ba3441"
+          >
+            !
+          </div>
+
+          <h2 class="title" id="errorTitle">
+            Verifikasi Tidak Berhasil
+          </h2>
+
+          <p class="subtitle" id="errorMessage">
+            Data KTA tidak dapat ditemukan.
+          </p>
+
+          <a href="/" class="button">
+            Kembali ke Website LKP
+          </a>
+        </div>
+
+        <!-- MEMBER RESULT -->
+        <div id="result" class="hidden">
+
+          <div class="member-profile">
+
+            <div class="photo-frame" id="photoBox">
+              <span class="photo-placeholder">
+                ♙
+              </span>
+            </div>
+
+            <h2 class="member-name" id="memberName">
+              -
+            </h2>
+
+            <div class="member-role" id="memberRole">
+              -
+            </div>
+
+            <span class="badge" id="statusBadge">
+              -
+            </span>
+
+          </div>
+
+          <div class="detail">
+
+            <div class="detail-row">
+              <div class="detail-label">
+                Nomor Induk Anggota
+              </div>
+
+              <div class="detail-value" id="memberNIA">
+                -
+              </div>
+            </div>
+
+            <div class="detail-row">
+              <div class="detail-label">
+                Jabatan
+              </div>
+
+              <div class="detail-value" id="memberJabatan">
+                -
+              </div>
+            </div>
+
+            <div class="detail-row">
+              <div class="detail-label">
+                Kepengurusan
+              </div>
+
+              <div class="detail-value" id="memberPengurus">
+                -
+              </div>
+            </div>
+
+            <div class="detail-row">
+              <div class="detail-label">
+                Masa Berlaku
+              </div>
+
+              <div class="detail-value" id="memberExpired">
+                -
+              </div>
+            </div>
+
+            <div class="detail-row">
+              <div class="detail-label">
+                Status KTA
+              </div>
+
+              <div class="detail-value" id="memberStatus">
+                -
+              </div>
+            </div>
+
+          </div>
+
+          <div
+            class="verification-note"
+            id="verificationNote"
+          >
+            Informasi keanggotaan diperoleh
+            dari database Lingkar Peduli Anak Negeri.
+          </div>
+
+          <div class="verification-time" id="verifiedAt">
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <strong>LINGKAR PEDULI ANAK NEGERI</strong>
+    <div>Dewan Pimpinan Pusat</div>
+    <div>
+      SK Kemenkumham RI:
+      AHU-0004737.AH.01.07.TAHUN 2022
+    </div>
+    <div>
+      © <span id="year"></span>
+      Lingkar Peduli Anak Negeri.
+    </div>
+  </footer>
+
+  <script>
+    // ==========================================
+    // KONFIGURASI API LKP
+    // ==========================================
+
+    const API_URL =
+      "https://script.google.com/macros/s/" +
+      "AKfycbxgwPp6PnJBzVtqvvlFLoGfMO4_5EjImGfkOp4--AB7Gmb7o_Pd1YnBf5ROjG269bvlJw" +
+      "/exec";
+
+    const params = new URLSearchParams(
+      window.location.search
+    );
+
+    const kode = params.get("kode");
+
+    // ==========================================
+    // HELPERS
+    // ==========================================
+
+    function byId(id) {
+      return document.getElementById(id);
+    }
+
+    function setText(id, value) {
+      byId(id).textContent =
+        value === null ||
+        value === undefined ||
+        String(value).trim() === ""
+          ? "-"
+          : String(value);
+    }
+
+    function showError(title, message) {
+      byId("loading").classList.add("hidden");
+      byId("result").classList.add("hidden");
+
+      setText("errorTitle", title);
+      setText("errorMessage", message);
+
+      byId("errorBox").classList.remove("hidden");
+    }
+
+    function formatDate(value) {
+      if (!value || value === "-") {
+        return "-";
+      }
+
+      const match = String(value).match(
+        /^(\d{4})-(\d{2})-(\d{2})$/
+      );
+
+      if (!match) {
+        return "-";
+      }
+
+      const year = Number(match[1]);
+      const month = Number(match[2]);
+      const day = Number(match[3]);
+
+      const date = new Date(
+        year,
+        month - 1,
+        day
+      );
+
+      if (
+        date.getFullYear() !== year ||
+        date.getMonth() !== month - 1 ||
+        date.getDate() !== day
+      ) {
+        return "-";
+      }
+
+      return new Intl.DateTimeFormat(
+        "id-ID",
+        {
+          day: "numeric",
+          month: "long",
+          year: "numeric"
+        }
+      ).format(date);
+    }
+
+    function setPhoto(url) {
+      const container = byId("photoBox");
+
+      container.replaceChildren();
+
+      const placeholder =
+        document.createElement("span");
+
+      placeholder.className =
+        "photo-placeholder";
+
+      placeholder.textContent = "♙";
+
+      container.appendChild(placeholder);
+
+      if (!url) return;
+
+      try {
+        const parsed = new URL(
+          String(url),
+          window.location.origin
+        );
+
+        // Foto hanya dari website resmi LKP.
+        const validHosts = [
+          "lingkarpedulianaknegeri.com",
+          "www.lingkarpedulianaknegeri.com"
+        ];
+
+        if (
+          parsed.protocol !== "https:" ||
+          !validHosts.includes(parsed.hostname)
+        ) {
+          return;
+        }
+
+        const img = document.createElement("img");
+
+        img.alt = "Foto anggota LKP";
+
+        img.onload = function() {
+          container.replaceChildren(img);
+        };
+
+        img.src = parsed.href;
+
+      } catch (_) {
+        // Tampilkan placeholder jika URL tidak valid.
+      }
+    }
+
+    // ==========================================
+    // TAMPILKAN HASIL VERIFIKASI
+    // ==========================================
+
+    function renderMember(response) {
+      const data = response.data || {};
+
+      byId("loading").classList.add("hidden");
+
+      setText("memberName", data.nama);
+      setText("memberRole", data.jabatan);
+
+      setText("memberNIA", data.nia);
+      setText("memberJabatan", data.jabatan);
+      setText("memberPengurus", data.kepengurusan);
+
+      setText(
+        "memberExpired",
+        formatDate(data.masa_berlaku)
+      );
+
+      const status = String(
+        data.status || "TIDAK DIKETAHUI"
+      ).toUpperCase();
+
+      setText("memberStatus", status);
+
+      const badge = byId("statusBadge");
+
+      badge.textContent = status;
+
+      badge.className = "badge";
+
+      if (data.is_valid === true && status === "AKTIF") {
+        byId("verificationNote").textContent =
+          "KTA tercatat aktif dalam database " +
+          "resmi Lingkar Peduli Anak Negeri. " +
+          "Status dapat berubah mengikuti " +
+          "ketetapan organisasi.";
+
+      } else {
+        badge.classList.add("invalid");
+
+        byId("verificationNote").textContent =
+          "KTA tidak memiliki status aktif " +
+          "yang berlaku saat pemeriksaan ini. " +
+          "Silakan menghubungi sekretariat LKP.";
+      }
+
+      if (
+        status === "BELUM BERLAKU" ||
+        status === "TIDAK DIKETAHUI"
+      ) {
+        badge.className = "badge pending";
+      }
+
+      setPhoto(data.foto);
+
+      if (response.verified_at) {
+        const verified = new Date(
+          response.verified_at
+        );
+
+        if (!Number.isNaN(verified.getTime())) {
+          setText(
+            "verifiedAt",
+            "Diperiksa pada " +
+            verified.toLocaleString(
+              "id-ID",
+              {
+                timeZone: "Asia/Jakarta",
+                dateStyle: "long",
+                timeStyle: "short"
+              }
+            ) +
+            " WIB"
+          );
+        }
+      }
+
+      byId("result").classList.remove("hidden");
+    }
+
+    // ==========================================
+    // AMBIL DATA DARI GOOGLE APPS SCRIPT
+    // ==========================================
+
+    async function verifyKTA() {
+
+      if (
+        !kode ||
+        !/^KTA-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(kode)
+      ) {
+        showError(
+          "Kode KTA Tidak Valid",
+          "Silakan pindai QR Code resmi " +
+          "yang terdapat pada KTA LKP."
+        );
+
+        return;
+      }
+
+      const url = new URL(API_URL);
+
+      url.searchParams.set(
+        "action",
+        "verifikasiKTA"
+      );
+
+      url.searchParams.set(
+        "kode",
+        kode
+      );
+
+      const controller = new AbortController();
+
+      const timeout = setTimeout(
+        () => controller.abort(),
+        15000
+      );
+
+      try {
+        const res = await fetch(
+          url.toString(),
+          {
+            method: "GET",
+            redirect: "follow",
+            cache: "no-store",
+            signal: controller.signal
+          }
+        );
+
+        if (!res.ok) {
+          throw new Error("HTTP " + res.status);
+        }
+
+        const response = await res.json();
+
+        if (
+          response.success === true &&
+          response.data
+        ) {
+          renderMember(response);
+
+        } else {
+          showError(
+            "KTA Tidak Ditemukan",
+            response.message ||
+            "Kode verifikasi tidak terdaftar."
+          );
+        }
+
+      } catch (err) {
+
+        console.error(
+          "Verifikasi gagal:",
+          err
+        );
+
+        showError(
+          "Koneksi Verifikasi Bermasalah",
+          "Halaman belum dapat membaca " +
+          "database KTA. Silakan coba kembali " +
+          "atau hubungi sekretariat LKP."
+        );
+
+      } finally {
+        clearTimeout(timeout);
+      }
+    }
+
+    // ==========================================
+    // MULAI
+    // ==========================================
+
+    byId("year").textContent =
+      new Date().getFullYear();
+
+    verifyKTA();
+
+  </script>
+
+</body>
+</html>
